@@ -1,1 +1,10 @@
 # CS-255
+Briefly summarize the DriverPass project. Who was the client? What type of system did they want you to design?
+The DriverPass project was a project brought to us by the client, DriverPass. They wanted us to design a system that could help their customers pass their driving test by selecting a package that could include online courses with tests, as well as the ability to make an appointment with one of their driving instructors to provide roadside instructions.
+What did you do particularly well? 
+In this project, I believe that I provided an explinations to what our systems do to people who do not understand all the technical jargon.
+If you could choose one part of your work on these documents to revise, what would you pick? How would you improve it?
+I feel that if I had to choose one part of my work to revise, I would pick the Gantt Chart. I would shorten it to better fit a screen; it seems to be stretched horizontally, so perhaps a vertical chart would look more readable to an audience.
+How did you interpret the user’s needs and implement them into your system design? Why is it so important to consider the user’s needs when designing?
+A need that I encountered when designing this system was the implementation of an admin user to modify/erase packages. We considered the users' needs when we designed because, in essence, they are the ones who will be using the system the most. Take, for example, if DriverPass had to suspend a package because there were not enough drivers to meet the package's demands, an admin would go into the system to pause a package so a customer isn't charged for a product that is unavailable. 
+How do you approach designing software? What techniques or strategies would you use in the future to analyze and design a system? In designing software, we must approach it from every point, from the backend to the frontend of the system. A technique I would use in the future is the ability to explain the system to someone who is not knowledgeable in the tech side of the system, because it provides good feedback on what a user will need to know about how the system could achieve the needs of the user.
